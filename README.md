@@ -100,3 +100,6 @@ ip dhcp pool ROGUE_POOL
 * Implementierung von **Dynamic ARP Inspection (DAI)** unter Nutzung der DHCP Snooping Binding Table.
 * Aktivierung von **IP Source Guard (IPSG)** zum Schutz vor IP-Spoofing.
 * Speicherung der vollständigen `running-config`-Dateien im Unterordner `/configs`.
+* 
+## 🛡️ Teil 2: Dynamic ARP Inspection (DAI)
+Die vollständige Dokumentation zur Konfiguration und Validierung von DAI findest du hier: [DAI Lab Dokumentation (Deutsch)](./dai_lab_documentation_german.md).
